@@ -1,0 +1,3 @@
+- [ ] Update portfolio.html: Integrate Bootstrap CSS and JS, fix typos and improve content, restructure with Bootstrap classes (navbar, cards, grid) for responsiveness and elegance.
+- [ ] Update portfolio.css: Refine styles with modern color scheme, better typography, subtle shadows, and ensure compatibility with Bootstrap.
+- [ ] Test the site by opening in browser to verify classy appearance.
